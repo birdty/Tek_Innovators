@@ -87,13 +87,12 @@ export default function SignInPage() {
                 disabled={isLoading}
               />
             </div>
-            <div>test</div>
             <div className="space-y-2">
               <Label htmlFor="password">Password</Label>
               <Input
                 id="password"
-                type="password"
-                placeholder="Enter your password"
+                type="text"
+                placeholder="Enter yourr password"
                 value={password}
                 onChange={(e) => setPassword(e.target.value)}
                 required
