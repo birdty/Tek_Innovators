@@ -87,7 +87,6 @@ export default function SignInPage() {
                 disabled={isLoading}
               />
             </div>
-            <div>test</div>
             <div className="space-y-2">
               <Label htmlFor="password">Password</Label>
               <Input
