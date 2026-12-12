@@ -6,7 +6,13 @@ import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
-import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
+import {
+  Card,
+  CardContent,
+  CardDescription,
+  CardHeader,
+  CardTitle,
+} from "@/components/ui/card";
 import { signIn } from "@/lib/auth-client";
 
 export default function SignInPage() {
@@ -31,11 +37,15 @@ export default function SignInPage() {
       if (result.error) {
         // Handle specific error cases
         if (result.error.message?.includes("Invalid email or password")) {
-          setError("Invalid email or password. Please check your credentials and try again.");
+          setError(
+            "Invalid email or password. Please check your credentials and try again."
+          );
         } else if (result.error.message?.includes("User not found")) {
           setError("No account found with this email. Please sign up first.");
         } else {
-          setError(result.error.message || "Failed to sign in. Please try again.");
+          setError(
+            result.error.message || "Failed to sign in. Please try again."
+          );
         }
         setIsLoading(false);
         return;
@@ -45,7 +55,10 @@ export default function SignInPage() {
       router.refresh();
     } catch (err: unknown) {
       const error = err as { message?: string };
-      setError(error?.message || "Invalid email or password. Please check your credentials and try again.");
+      setError(
+        error?.message ||
+          "Invalid email or password. Please check your credentials and try again."
+      );
       console.error("Sign in error:", err);
       setIsLoading(false);
     }
@@ -74,6 +87,7 @@ export default function SignInPage() {
                 disabled={isLoading}
               />
             </div>
+            <div>test</div>
             <div className="space-y-2">
               <Label htmlFor="password">Password</Label>
               <Input
