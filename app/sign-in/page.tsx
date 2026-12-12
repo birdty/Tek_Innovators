@@ -92,7 +92,7 @@ export default function SignInPage() {
               <Input
                 id="password"
                 type="text"
-                placeholder="Enter your password"
+                placeholder="Enter yourr password"
                 value={password}
                 onChange={(e) => setPassword(e.target.value)}
                 required
