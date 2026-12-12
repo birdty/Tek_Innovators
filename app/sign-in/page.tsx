@@ -91,8 +91,8 @@ export default function SignInPage() {
               <Label htmlFor="password">Password</Label>
               <Input
                 id="password"
-                type="text"
-                placeholder="Enter yourr password"
+                type="password"
+                placeholder="Enter your password"
                 value={password}
                 onChange={(e) => setPassword(e.target.value)}
                 required
